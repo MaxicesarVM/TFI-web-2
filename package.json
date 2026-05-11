@@ -17,5 +17,12 @@
   "bugs": {
     "url": "https://github.com/MaxicesarVM/TFI-web-2/issues"
   },
-  "homepage": "https://github.com/MaxicesarVM/TFI-web-2#readme"
+  "homepage": "https://github.com/MaxicesarVM/TFI-web-2#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.3",
+    "sequelize": "^6.37.8"
+  }
 }
